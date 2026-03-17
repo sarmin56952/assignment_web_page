@@ -1,0 +1,341 @@
+*{
+    margin: 0;
+    padding: 0;
+       font-family: "plus Jakarta Sans", sans-serif;
+}
+body{
+    background-color: #FFFEFA;
+}
+/* hero section */
+#hero{
+    padding-left: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.panda{
+    padding-left: 40px;
+
+}
+.menu{
+    padding-right: 50px;
+}
+/* second section */
+#second{
+        background-color: #FEEAE9;
+        border-radius: 20px;
+        display: flex;
+        padding:50px 80px ;
+        justify-content: space-between;
+        align-items: center;
+        margin: 60px 60px;
+        padding-bottom: 30px;
+    
+    
+} 
+.miled h1{
+    font-size: 35px;
+    font-weight: bold;
+    padding-bottom: 20px;
+    padding-right: 40px;
+    margin: 0;
+
+}
+
+.miled p{
+    font-size: 16px;
+    color: #4E4E4E;
+    padding-right: 40px;
+    padding-bottom: 40px;
+}
+.miled h3{
+    color: #FF136F;
+    font-size: 30px;
+    padding-bottom: 10px;
+}
+.second-btn{
+    background-color: #FF136F;
+    padding: 14px 30px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+.hero-tv img{
+    height: 378px;
+    width: 400px;
+}
+
+/* catagory section */
+#catagories{
+    display: flex;
+    justify-content: space-between;
+    
+        padding-bottom: 0px 60px;
+        gap: 20px;
+        margin: 60px 60px;
+}
+h1{
+    margin-left: 60px;
+    /* margin-bottom: 10px; */
+}
+.cat-card{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 32%;
+    padding: 20px 15px;
+    border-radius: 15px;
+    color: white;
+}
+.watch{
+    background-color: #FFA33C;
+}
+.bag{
+    background-color: #FF136F;
+}
+.shoes{
+    background-color: #4313FF;
+}
+.cat-card h1{
+    font-size: 30px;
+    padding: 0;
+}
+.cat-card img{
+    width: 80px;
+}
+#shoes{
+    display: flex;
+    justify-content: space-between;
+     margin: 60px 60px;
+
+}
+#bag{
+    display: flex;
+    justify-content: space-between;
+     margin: 60px 60px;
+}
+.rdms{
+    border: 1px solid #929292;
+    margin: 10px;
+    border-radius: 10px;
+}
+.title-shoe{
+    text-align: center;
+    padding-bottom: 10px;
+}
+.discrip {
+    text-align: center;
+    font-size: 14px;
+}
+.price{
+    text-align: center;
+}
+.buy-now-btn{
+    background-color: black;
+    color: white;
+    padding: 10px 10px;
+    cursor: pointer;
+    /* text-align: center;
+    align-items: center; */
+    /* margin: auto; */
+}
+
+.show-buy{
+    text-align: center;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    /* background-color: black; */
+}
+#touch{
+    background-color: #FFF2F1;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* border-radius: 15px; */
+    margin: 50px 0;
+    margin: 60px 60px;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+}
+#touch h2{
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+#touch p{
+    color: #707070;
+    margin-bottom: 30px;
+}
+.send input{
+    flex: 1;
+    border: none;
+    padding: 10px 60px ;
+    outline: none;
+    font-size: 16px;
+    /* text-align: left; */
+}
+.touch-btn{
+    background-color: #FF136F;
+    padding: 10px 20px;
+    color: white;
+}
+
+.hidden{
+    display: none;
+}
+
+/* responsive */
+
+        /* laptop device 1025 - 1200 */
+        @media screen and (max-width:1200px) {
+           
+
+           
+   
+        }
+         /* tablat device  769 - 1024 px*/
+         @media  screen and (max-width:1024px) {
+         #hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1140px; 
+    margin: 0 auto;    
+    padding: 20px 0;   
+}
+
+           #second {
+    background-color: #FEEAE9;
+    border-radius: 20px;
+    flex-direction: column;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1140px; 
+    margin: 40px 40px; 
+    padding: 50px 100px; 
+}
+.cat{
+    text-align: center;
+    font-size: 50px;
+}
+
+#catagories{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    /* padding: 10px 10px; */
+    align-items: center;
+}
+#shoes{
+     display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+
+}
+#bag{
+     display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+
+}
+         }
+
+         /* android device landscap 569 - 768 */
+         @media screen and (max-width:768px) {
+             
+#second h1{
+    font-size: 24px;
+}
+
+#second p{
+    font-size: 14px;
+}
+#catagories{
+   flex-direction: column !important;
+        align-items: center;
+        gap: 20px
+}
+.cat-card {
+        width: 90%; 
+        max-width: 350px;   
+        justify-content: space-around; 
+        padding: 20px;
+        box-sizing: border-box; 
+/* .hero-tv{
+   
+} */
+}     
+         }
+         /* android device potrait  up to 320 */
+         @media screen and (max-width:568px) {
+            .panda img{
+                width: 100px;
+            }
+            .menu img{
+                width: 50px;
+            }
+            .hero-tv img{
+                width: 200px;
+            }
+            #second h1{
+                font-size: 18px;
+            }
+            #second p{
+                font-size: 10px;
+            }
+            #second h3{
+                font-size: 20px;
+            }
+            .second-btn{
+                font-size: 10px;
+            }
+            .cat{
+    text-align: center;
+    font-size: 30px;
+}
+#catagories {
+    display: flex;
+    flex-direction: column !important;
+    align-items: center;
+    gap: 20px; /* গ্যাপ ১০ এর বদলে ২০ দিলে দেখতে সুন্দর লাগবে */
+    margin: 20px auto;
+}
+.cat-card {
+    width: 90% !important; /* স্ক্রিনের ৯০% জায়গা নেবে */
+    max-width: 320px;      /* এটি ১৫০ পিক্সেল ছিল, তাই ভেঙে যাচ্ছিল। এখন ৩২০ করে দিন */
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 20px 30px;    /* প্যাডিং একটু বাড়িয়ে দিন */
+    border-radius: 15px;
+    box-sizing: border-box; 
+    height: 120px;         /* কার্ডের একটি নির্দিষ্ট উচ্চতা দিন */
+}
+#touch h2{
+    font-size:18px ;
+} 
+#touch p{
+    font-size: 10px;
+} 
+.send {
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+    gap: 15px;              
+    width: 100%;            
+}  
+.send input{
+    padding: 7px;
+    padding-bottom: 10px;
+}  
+.touch-btn{
+    padding-top: 10px;
+    align-items: center;
+    text-align: center;
+} 
+    }
